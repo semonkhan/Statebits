@@ -441,15 +441,6 @@ statebits/
 ```
 
 Tests span core, async, distributed, streaming, GraphQL, time-series, encryption, ML, and backward compatibility.
-
-<br/>
-
-## Contributing
-
-Contributions are welcome — bug fixes, new features, docs improvements, or example scripts.
-
-See [CONTRIBUTING.md](CONTRIBUTING.md) to get started.
-
 <br/>
 
 ## Links
@@ -457,10 +448,10 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) to get started.
 | | |
 |---|---|
 | 🌐 Homepage | https://statebits.xyz |
-| 📖 Documentation | https://statebits.xyz/docs |
+| 📖 Documentation | https://statebits.xyz|
 | 📦 PyPI | https://pypi.org/project/statebits/ |
-| 🐛 Issues | https://github.com/semonkhan/statebits/issues |
-| 💬 Repository | https://github.com/semonkhan/statebits |
+| 🐛 Issues | https://github.com/semonkhan/Statebits/issues |
+| 💬 Repository | https://github.com/semonkhan/Statebits |
 
 <br/>
 
